@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">FouadAgent</string>
+    <string name="new_chat">محادثة جديدة</string>
+    <string name="saved_chats">المحادثات المحفوظة</string>
+    <string name="search_chats_hint">ابحث في المحادثات والرسائل...</string>
+    <string name="type_message_hint">اكتب رسالتك أو مهمتك هنا...</string>
+    <string name="send_message">إرسال</string>
+    <string name="stop_generation">إيقاف</string>
+    <string name="settings_title">إعدادات المفاتيح والنماذج</string>
+    <string name="local_server_hub">مركز الخادم المحلي</string>
+    <string name="direct_mode">محادثة مباشرة</string>
+    <string name="server_mode">وضع الخادم المحلي</string>
+    <string name="pin_model">تثبيت النموذج</string>
+    <string name="auto_fallback">تبديل تلقائي عند التعطل</string>
+    <string name="test_providers">اختبار جميع المفاتيح</string>
+    <string name="save_settings">حفظ التغييرات</string>
+    <string name="copy_code">نسخ الكود</string>
+    <string name="copied_feedback">تم النسخ إلى الحافظة</string>
+    <string name="no_conversations">لا توجد محادثات محفوظة بعد</string>
+    <string name="open_drawer">فتح القائمة الجانبية</string>
+    <string name="back_action">رجوع</string>
+</resources>

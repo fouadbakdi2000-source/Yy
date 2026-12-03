@@ -1,0 +1,6 @@
+{
+  "name": "FouadAgent",
+  "description": "تطبيق محادثة ذكي مباشر ومتعدد المزودين مع قاعدة بيانات SQLite محلية دائمة وربط اختياري بالخادم المحلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
